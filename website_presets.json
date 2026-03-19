@@ -1,0 +1,55 @@
+{
+  "presets": {
+    "Harvard Business School": {
+      "faculty_list_url": "https://www.hbs.edu/faculty/Pages/browse.aspx?faculty=Current",
+      "faculty_link_selector": "a[href*='profile.aspx?facId=']",
+      "additional_info_selector": "div[id*='additional'], section[id*='additional'], .additional-info, .additional-information",
+      "cv_keywords": ["curriculum vitae", "cv", "resume", "resumé", "résumé", "curriculum vita", "vita", "biography", "bio"],
+      "exclude_keywords": ["paper", "research", "publication", "article", "working paper", "journal", "conference", "proceeding", "abstract", "summary", "presentation", "slides", "talk", "speech", "interview", "news", "press", "media", "blog", "opinion", "commentary", "case study"],
+      "file_prefix": "HBS",
+      "school_name": "Harvard Business School",
+      "delay_seconds": 1
+    },
+    "MIT Sloan": {
+      "faculty_list_url": "https://mitsloan.mit.edu/faculty",
+      "faculty_link_selector": "a[href*='/faculty/']",
+      "additional_info_selector": ".faculty-detail, .profile-content, .additional-info",
+      "cv_keywords": ["curriculum vitae", "cv", "resume", "resumé", "résumé", "curriculum vita", "vita", "biography", "bio"],
+      "exclude_keywords": ["paper", "research", "publication", "article", "working paper", "journal", "conference", "proceeding", "abstract", "summary", "presentation", "slides", "talk", "speech", "interview", "news", "press", "media", "blog", "opinion", "commentary", "case study"],
+      "file_prefix": "MIT",
+      "school_name": "MIT Sloan",
+      "delay_seconds": 1
+    },
+    "Stanford GSB": {
+      "faculty_list_url": "https://www.gsb.stanford.edu/faculty-research/faculty",
+      "faculty_link_selector": "a[href*='/faculty/']",
+      "additional_info_selector": ".faculty-profile, .profile-details, .additional-info",
+      "cv_keywords": ["curriculum vitae", "cv", "resume", "resumé", "résumé", "curriculum vita", "vita", "biography", "bio"],
+      "exclude_keywords": ["paper", "research", "publication", "article", "working paper", "journal", "conference", "proceeding", "abstract", "summary", "presentation", "slides", "talk", "speech", "interview", "news", "press", "media", "blog", "opinion", "commentary", "case study"],
+      "file_prefix": "Stanford",
+      "school_name": "Stanford GSB",
+      "delay_seconds": 1
+    },
+    "Wharton": {
+      "faculty_list_url": "https://www.wharton.upenn.edu/faculty/",
+      "faculty_link_selector": "a[href*='/faculty/']",
+      "additional_info_selector": ".faculty-profile, .profile-content, .additional-info",
+      "cv_keywords": ["curriculum vitae", "cv", "resume", "resumé", "résumé", "curriculum vita", "vita", "biography", "bio"],
+      "exclude_keywords": ["paper", "research", "publication", "article", "working paper", "journal", "conference", "proceeding", "abstract", "summary", "presentation", "slides", "talk", "speech", "interview", "news", "press", "media", "blog", "opinion", "commentary", "case study"],
+      "file_prefix": "Wharton",
+      "school_name": "Wharton",
+      "delay_seconds": 1
+    },
+    "Kellogg": {
+      "faculty_list_url": "https://www.kellogg.northwestern.edu/faculty/",
+      "faculty_link_selector": "a[href*='/faculty/']",
+      "additional_info_selector": ".faculty-profile, .profile-details, .additional-info",
+      "cv_keywords": ["curriculum vitae", "cv", "resume", "resumé", "résumé", "curriculum vita", "vita", "biography", "bio"],
+      "exclude_keywords": ["paper", "research", "publication", "article", "working paper", "journal", "conference", "proceeding", "abstract", "summary", "presentation", "slides", "talk", "speech", "interview", "news", "press", "media", "blog", "opinion", "commentary", "case study"],
+      "file_prefix": "Kellogg",
+      "school_name": "Kellogg",
+      "delay_seconds": 1
+    }
+  }
+}
+

@@ -1,0 +1,28 @@
+{
+  "journal_url": "https://www.aeaweb.org/journals/aer/issues",
+  "journal_name": "American Economic Review (Demo)",
+  "article_selector": "a[href*=\"article\"]",
+  "pdf_keywords": [
+    "pdf",
+    "article",
+    "download",
+    "full text"
+  ],
+  "supplementary_keywords": [
+    "supplementary",
+    "replication",
+    "data",
+    "code",
+    "appendix"
+  ],
+  "output_folder": "./downloaded_cvs/Journal_Downloads_Demo",
+  "file_prefix": "AER_Demo",
+  "delay_seconds": 2,
+  "download_timeout": 30,
+  "page_timeout": 30,
+  "max_retries": 3,
+  "download_pdfs": true,
+  "download_supplementary": true,
+  "year_range": "2020-2025",
+  "volume_range": "110-115"
+}

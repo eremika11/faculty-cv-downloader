@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Downloaded output files (not tracked in repo)
+downloaded_cvs/
+*_cvs/
+hbs_cvs/
+
+# macOS
+.DS_Store
+
+# Config files with personal paths (copy from *_config.json.example)
+# Uncomment below if you want to exclude your local configs:
+# cv_downloader_config.json
+# journal_downloader_demo_config.json
+
+# Logs
+*.log
